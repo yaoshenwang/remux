@@ -1,5 +1,13 @@
 # Remux
 
+![Status: Inactive](https://img.shields.io/badge/Status-Inactive-lightgrey.svg) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+> ⚠️ **Status: Inactive / Unmaintained**
+>
+> This repository is no longer under active development. No ongoing maintenance, bug fixes, or feature updates are planned, and deployment/release workflows have been disabled.
+>
+> **Security note:** If you run `server.js` yourself, set `REMUX_TOKEN` and bind/proxy it behind localhost or an authenticated reverse proxy — without `REMUX_TOKEN`, WebSocket access is unauthenticated and listens on all interfaces by default.
+
 ![Remux hero](./docs/assets/hero.svg)
 
 **Runtime Cockpit now, Agentic Workstation next, Collaboration OS later.**
@@ -201,4 +209,4 @@ Made with [contrib.rocks](https://contrib.rocks).
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+[MITNC-1.0](./LICENSE) (`LicenseRef-MITNC-1.0`, source-available, excluding Anthropic, PBC) for maintainer-owned original work from this change onward. Prior commits, releases, and third-party contributions retain their original license terms and notices.

@@ -2,7 +2,7 @@
   "name": "remux",
   "version": "0.3.0",
   "description": "Remote terminal workspace — powered by ghostty-web",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yaoshenwang/remux.git"
